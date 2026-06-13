@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5186e410fbf3479b9eb8cc5dfbf05f06" Name="Diagram1">
+        <EntityTypeShape EntityType="DBMebelShopModel.Deliverer" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.DeliveryPoint" Width="1.5" PointX="0.75" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.EdIzm" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.Manufacturer" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.Order" Width="1.5" PointX="3" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.OrderProduct" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.OrderStatus" Width="1.5" PointX="0.75" PointY="16.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.ProductCategory" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.Roles" Width="1.5" PointX="1.5" PointY="22.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBMebelShopModel.Users" Width="1.5" PointX="0.75" PointY="18.5" IsExpanded="true" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Product_Deliverer" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Order_DeliveryPoint" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Product_EdIzm" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Product_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Order_OrderStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Order_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_OrderProduct_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_OrderProduct_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Product_ProductCategory" ManuallyRouted="false" />
+        <AssociationConnector Association="DBMebelShopModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
